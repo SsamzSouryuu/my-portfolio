@@ -1,0 +1,11 @@
+/.venv
+/.vscode
+/GenerateAI
+/Konsisten Web
+/PortofolioWeb
+/THP DATA
+/WLadder
+/node_modules
+/package-lock.json
+/package.json
+/tailwind.config.js
